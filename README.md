@@ -19,7 +19,7 @@
 - [x] Cool clock
   - [x] Custom title
   - [x] Different fonts
-- [ ] Bang suggestions/display
+- [x] Bang suggestions/display
 - [ ] Maybe weather??
 - [ ] Make the website search not powered by Unduck (but by this website itself)
 ---
