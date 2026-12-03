@@ -1,5 +1,5 @@
 <h1 align="center">unduck-startpage</h1>
-<h3 align="center"><a href="https://search.gs0.me">search.gs0.me</a></h3> <br>
+<h3 align="center"><a href="https://start.gs0.me">start.gs0.me</a></h3> <br>
 
 > [!NOTE]
 > obviously this project searches using [unduck](https://github.com/T3-Content/unduck) that uses the MIT license, <br>
